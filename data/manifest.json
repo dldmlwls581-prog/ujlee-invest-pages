@@ -1,51 +1,51 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T08:51:33.553Z",
+  "generatedAt": "2026-12-07T23:11:40.170Z",
   "mode": "scheduled-snapshots",
   "bootstrap": false,
   "files": {
     "gpu-rental.json": {
-      "updatedAt": "2026-12-07T08:51:33.944Z",
+      "updatedAt": "2026-12-07T23:11:40.564Z",
       "status": "ok"
     },
     "rates.json": {
-      "updatedAt": "2026-12-07T08:51:35.488Z",
+      "updatedAt": "2026-12-07T23:11:40.979Z",
       "status": "ok"
     },
     "macro.json": {
-      "updatedAt": "2026-12-07T08:51:35.820Z",
+      "updatedAt": "2026-12-07T23:11:41.531Z",
       "status": "ok"
     },
     "news-global.json": {
-      "updatedAt": "2026-12-07T08:51:38.163Z",
+      "updatedAt": "2026-12-07T23:11:45.468Z",
       "status": "ok"
     },
     "news-us.json": {
-      "updatedAt": "2026-12-07T08:51:40.970Z",
+      "updatedAt": "2026-12-07T23:11:47.357Z",
       "status": "ok"
     },
     "news-kr.json": {
-      "updatedAt": "2026-12-07T08:51:42.500Z",
+      "updatedAt": "2026-12-07T23:11:49.176Z",
       "status": "ok"
     },
     "news-tw.json": {
-      "updatedAt": "2026-12-07T08:51:46.135Z",
+      "updatedAt": "2026-12-07T23:11:52.769Z",
       "status": "ok"
     },
     "news-cn.json": {
-      "updatedAt": "2026-12-07T08:51:48.989Z",
+      "updatedAt": "2026-12-07T23:11:54.713Z",
       "status": "ok"
     },
     "news-jp.json": {
-      "updatedAt": "2026-12-07T08:51:52.024Z",
+      "updatedAt": "2026-12-07T23:11:59.555Z",
       "status": "ok"
     },
     "news-tech.json": {
-      "updatedAt": "2026-12-07T08:51:52.783Z",
+      "updatedAt": "2026-12-07T23:12:00.813Z",
       "status": "ok"
     },
     "news-ai.json": {
-      "updatedAt": "2026-12-07T08:51:55.044Z",
+      "updatedAt": "2026-12-07T23:12:02.552Z",
       "status": "ok"
     },
     "breadth-global.json": {
