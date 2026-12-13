@@ -1,59 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T03:36:09.576Z",
+  "generatedAt": "2026-12-13T09:27:37.590Z",
   "mode": "scheduled-snapshots",
   "bootstrap": false,
   "files": {
     "gpu-rental.json": {
-      "updatedAt": "2026-12-13T03:36:10.212Z",
+      "updatedAt": "2026-12-13T09:27:37.932Z",
       "status": "ok"
     },
     "rates.json": {
-      "updatedAt": "2026-12-13T03:36:10.572Z",
+      "updatedAt": "2026-12-13T09:27:38.433Z",
       "status": "ok"
     },
     "macro.json": {
-      "updatedAt": "2026-12-13T03:36:11.270Z",
+      "updatedAt": "2026-12-13T09:27:38.986Z",
       "status": "ok"
     },
     "news-global.json": {
-      "updatedAt": "2026-12-13T03:36:14.927Z",
+      "updatedAt": "2026-12-13T09:27:41.235Z",
       "status": "ok"
     },
     "news-us.json": {
-      "updatedAt": "2026-12-13T03:36:17.493Z",
+      "updatedAt": "2026-12-13T09:27:45.059Z",
       "status": "ok"
     },
     "news-kr.json": {
-      "updatedAt": "2026-12-13T03:36:18.695Z",
+      "updatedAt": "2026-12-13T09:27:46.119Z",
       "status": "ok"
     },
     "news-tw.json": {
-      "updatedAt": "2026-12-13T03:36:19.052Z",
+      "updatedAt": "2026-12-13T09:27:46.386Z",
       "status": "ok"
     },
     "news-cn.json": {
-      "updatedAt": "2026-12-13T03:36:20.284Z",
+      "updatedAt": "2026-12-13T09:27:47.761Z",
       "status": "ok"
     },
     "news-jp.json": {
-      "updatedAt": "2026-12-13T03:36:21.912Z",
+      "updatedAt": "2026-12-13T09:27:49.223Z",
       "status": "ok"
     },
     "news-tech.json": {
-      "updatedAt": "2026-12-13T03:36:23.062Z",
+      "updatedAt": "2026-12-13T09:27:49.991Z",
       "status": "ok"
     },
     "news-ai.json": {
-      "updatedAt": "2026-12-13T03:36:23.632Z",
+      "updatedAt": "2026-12-13T09:27:51.178Z",
       "status": "ok"
     },
     "markets.json": {
-      "updatedAt": "2026-12-13T03:36:23.734Z",
+      "updatedAt": "2026-12-13T09:27:51.270Z",
       "status": "ok"
     },
     "kr-indices.json": {
-      "updatedAt": "2026-12-13T03:36:25.380Z",
+      "updatedAt": "2026-12-13T09:27:52.794Z",
       "status": "ok"
     },
     "breadth-global.json": {
