@@ -1,24 +1,472 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T01:19:32.807Z",
+  "generatedAt": "2026-12-19T09:34:48.017Z",
   "mode": "scheduled-snapshots",
   "bootstrap": false,
   "files": {
     "gpu-rental.json": {
-      "updatedAt": "2026-12-19T01:19:33.146Z",
+      "updatedAt": "2026-12-19T09:34:48.382Z",
       "status": "ok"
     },
     "rates.json": {
-      "updatedAt": "2026-12-19T01:19:42.232Z",
+      "updatedAt": "2026-12-19T09:34:48.669Z",
       "status": "ok"
     },
     "macro.json": {
-      "updatedAt": "2026-12-19T01:19:34.217Z",
+      "updatedAt": "2026-12-19T09:34:49.185Z",
       "status": "ok"
     },
-    "markets.json": {
-      "updatedAt": "2026-12-19T01:19:34.349Z",
+    "news-global.json": {
+      "updatedAt": "2026-12-19T09:34:51.892Z",
       "status": "ok"
+    },
+    "news-us.json": {
+      "updatedAt": "2026-12-19T09:34:54.319Z",
+      "status": "ok"
+    },
+    "news-kr.json": {
+      "updatedAt": "2026-12-19T09:34:55.860Z",
+      "status": "ok"
+    },
+    "news-tw.json": {
+      "updatedAt": "2026-12-19T09:34:57.777Z",
+      "status": "ok"
+    },
+    "news-cn.json": {
+      "updatedAt": "2026-12-19T09:34:58.976Z",
+      "status": "ok"
+    },
+    "news-jp.json": {
+      "updatedAt": "2026-12-19T09:35:01.288Z",
+      "status": "ok"
+    },
+    "news-tech.json": {
+      "updatedAt": "2026-12-19T09:35:02.044Z",
+      "status": "ok"
+    },
+    "news-ai.json": {
+      "updatedAt": "2026-12-19T09:35:03.126Z",
+      "status": "ok"
+    },
+    "breadth-global.json": {
+      "updatedAt": "2026-12-19T01:21:26.599Z",
+      "status": "ok"
+    },
+    "breadth-kr.json": {
+      "updatedAt": "2026-12-19T01:21:44.046Z",
+      "status": "ok"
+    },
+    "briefings.json": {
+      "updatedAt": null,
+      "status": "retained"
+    },
+    "charts/CBOE%3AVIX.json": {
+      "updatedAt": "2026-12-19T01:21:45.070Z",
+      "status": "ok"
+    },
+    "charts/DJ%3ADJI.json": {
+      "updatedAt": "2026-12-19T01:21:45.284Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A000150.json": {
+      "updatedAt": "2026-12-19T01:22:00.069Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A000270.json": {
+      "updatedAt": "2026-12-19T01:21:50.336Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A000500.json": {
+      "updatedAt": "2026-12-12T11:51:41.583Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A000660.json": {
+      "updatedAt": "2026-12-19T01:21:47.520Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A000720.json": {
+      "updatedAt": "2026-12-19T01:22:01.248Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A000810.json": {
+      "updatedAt": "2026-12-19T01:21:51.797Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A003230.json": {
+      "updatedAt": "2026-12-19T01:22:00.490Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A003490.json": {
+      "updatedAt": "2026-12-19T01:21:58.073Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A003550.json": {
+      "updatedAt": "2026-12-19T01:21:55.509Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A003670.json": {
+      "updatedAt": "2026-12-19T01:21:54.650Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A005380.json": {
+      "updatedAt": "2026-12-19T01:21:48.101Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A005490.json": {
+      "updatedAt": "2026-12-19T01:21:52.569Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A005830.json": {
+      "updatedAt": "2026-12-19T01:21:58.259Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A005930.json": {
+      "updatedAt": "2026-12-19T01:21:47.221Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A005935.json": {
+      "updatedAt": "2026-12-19T01:21:48.648Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A005940.json": {
+      "updatedAt": "2026-12-19T01:22:01.138Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A006400.json": {
+      "updatedAt": "2026-12-19T01:21:50.523Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A006800.json": {
+      "updatedAt": "2026-12-19T01:21:56.118Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A009150.json": {
+      "updatedAt": "2026-12-19T01:21:48.890Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A009540.json": {
+      "updatedAt": "2026-12-19T01:21:54.202Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A010120.json": {
+      "updatedAt": "2026-12-19T01:21:52.038Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A010130.json": {
+      "updatedAt": "2026-12-19T01:21:53.315Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A010140.json": {
+      "updatedAt": "2026-12-19T01:21:55.823Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A010950.json": {
+      "updatedAt": "2026-12-19T01:21:58.812Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A011070.json": {
+      "updatedAt": "2026-12-19T01:22:01.803Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A011200.json": {
+      "updatedAt": "2026-12-19T01:21:52.351Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A012330.json": {
+      "updatedAt": "2026-12-19T01:21:50.666Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A012450.json": {
+      "updatedAt": "2026-12-19T01:21:50.968Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A0126Z0.json": {
+      "updatedAt": "2026-12-19T01:22:00.525Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A015760.json": {
+      "updatedAt": "2026-12-19T01:21:53.854Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A016360.json": {
+      "updatedAt": "2026-12-02T17:27:11.956Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A017670.json": {
+      "updatedAt": "2026-12-19T01:21:55.292Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A018260.json": {
+      "updatedAt": "2026-12-19T01:21:52.108Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A021240.json": {
+      "updatedAt": "2026-11-30T00:55:59.909Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A024110.json": {
+      "updatedAt": "2026-12-19T01:21:55.820Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A028050.json": {
+      "updatedAt": "2026-12-19T01:21:56.459Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A028260.json": {
+      "updatedAt": "2026-12-19T01:21:49.771Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A030200.json": {
+      "updatedAt": "2026-12-19T01:21:57.209Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A032640.json": {
+      "updatedAt": "2026-11-26T19:37:49.276Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A032830.json": {
+      "updatedAt": "2026-12-19T01:21:49.367Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A033780.json": {
+      "updatedAt": "2026-12-19T01:21:54.404Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A034020.json": {
+      "updatedAt": "2026-12-19T01:21:51.022Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A034730.json": {
+      "updatedAt": "2026-12-19T01:21:49.987Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A035420.json": {
+      "updatedAt": "2026-12-19T01:21:48.311Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A035720.json": {
+      "updatedAt": "2026-12-19T01:21:56.344Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A036930.json": {
+      "updatedAt": "2026-12-06T15:40:16.697Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A042660.json": {
+      "updatedAt": "2026-12-19T01:21:54.980Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A042700.json": {
+      "updatedAt": "2026-12-19T01:21:54.076Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A047050.json": {
+      "updatedAt": "2026-12-19T01:22:00.690Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A047810.json": {
+      "updatedAt": "2026-12-19T01:21:59.348Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A051910.json": {
+      "updatedAt": "2026-12-19T01:21:53.647Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A055550.json": {
+      "updatedAt": "2026-12-19T01:21:50.090Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A064350.json": {
+      "updatedAt": "2026-12-19T01:22:02.229Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A064400.json": {
+      "updatedAt": "2026-12-19T01:21:59.377Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A066570.json": {
+      "updatedAt": "2026-12-19T01:21:51.555Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A068270.json": {
+      "updatedAt": "2026-12-19T01:21:48.335Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A071050.json": {
+      "updatedAt": "2026-12-19T01:22:02.200Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A078930.json": {
+      "updatedAt": "2026-12-15T16:02:14.523Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A079550.json": {
+      "updatedAt": "2026-12-19T01:22:01.047Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A086280.json": {
+      "updatedAt": "2026-12-19T01:21:54.746Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A086520.json": {
+      "updatedAt": "2026-12-19T01:21:59.527Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A086790.json": {
+      "updatedAt": "2026-12-19T01:21:51.222Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A090430.json": {
+      "updatedAt": "2026-12-19T01:22:01.579Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A096770.json": {
+      "updatedAt": "2026-12-19T01:21:55.263Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A105560.json": {
+      "updatedAt": "2026-12-19T01:21:49.440Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A138040.json": {
+      "updatedAt": "2026-12-19T01:21:53.011Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A161390.json": {
+      "updatedAt": "2026-12-19T01:22:01.656Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A180640.json": {
+      "updatedAt": "2026-12-19T01:21:57.521Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A196170.json": {
+      "updatedAt": "2026-12-19T01:21:57.215Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A207940.json": {
+      "updatedAt": "2026-12-19T01:21:49.165Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A247540.json": {
+      "updatedAt": "2026-12-19T01:21:58.569Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A259960.json": {
+      "updatedAt": "2026-12-19T01:21:59.945Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A267250.json": {
+      "updatedAt": "2026-12-19T01:21:56.979Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A267260.json": {
+      "updatedAt": "2026-12-19T01:21:53.545Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A272210.json": {
+      "updatedAt": "2026-12-19T01:21:56.635Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A277810.json": {
+      "updatedAt": "2026-12-19T01:21:58.176Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A278470.json": {
+      "updatedAt": "2026-12-19T01:21:57.728Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A298040.json": {
+      "updatedAt": "2026-12-19T01:21:53.092Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A307950.json": {
+      "updatedAt": "2026-12-19T01:21:57.717Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A316140.json": {
+      "updatedAt": "2026-12-19T01:21:52.705Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A323410.json": {
+      "updatedAt": "2026-12-19T01:21:58.821Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A326030.json": {
+      "updatedAt": "2026-12-01T10:50:37.644Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A329180.json": {
+      "updatedAt": "2026-12-19T01:21:51.487Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A352820.json": {
+      "updatedAt": "2026-12-19T01:22:02.322Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A373220.json": {
+      "updatedAt": "2026-12-19T01:21:47.798Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A402340.json": {
+      "updatedAt": "2026-12-19T01:21:48.789Z",
+      "status": "ok"
+    },
+    "charts/KRX%3A443060.json": {
+      "updatedAt": "2026-12-19T01:21:59.868Z",
+      "status": "ok"
+    },
+    "charts/KRX%3AKOSDAQ.json": {
+      "updatedAt": "2026-12-19T01:21:46.605Z",
+      "status": "ok"
+    },
+    "charts/KRX%3AKOSPI.json": {
+      "updatedAt": "2026-12-19T01:21:46.384Z",
+      "status": "ok"
+    },
+    "charts/KRX%3AKOSPI200.json": {
+      "updatedAt": "2026-12-19T01:21:46.957Z",
+      "status": "ok"
+    },
+    "charts/NASDAQ%3AIXIC.json": {
+      "updatedAt": "2026-12-19T01:21:44.533Z",
+      "status": "ok"
+    },
+    "charts/NASDAQ%3ANDX.json": {
+      "updatedAt": "2026-12-19T01:21:44.574Z",
+      "status": "ok"
+    },
+    "charts/NASDAQ%3ASOX.json": {
+      "updatedAt": "2026-12-19T01:21:45.061Z",
+      "status": "ok"
+    },
+    "charts/SP%3ASPX.json": {
+      "updatedAt": "2026-12-19T01:21:44.554Z",
+      "status": "ok"
+    },
+    "charts/SSE%3A000001.json": {
+      "updatedAt": "2026-12-19T01:21:45.768Z",
+      "status": "ok"
+    },
+    "charts/SSE%3A000300.json": {
+      "updatedAt": "2026-12-19T01:21:47.760Z",
+      "status": "ok"
+    },
+    "charts/SZSE%3A399001.json": {
+      "updatedAt": "2026-12-19T01:21:46.087Z",
+      "status": "ok"
+    },
+    "charts/TVC%3ANI225.json": {
+      "updatedAt": "2026-12-19T01:21:45.626Z",
+      "status": "ok"
+    },
+    "charts/TWSE%3AIX0001.json": {
+      "updatedAt": "2026-12-19T01:21:45.574Z",
+      "status": "ok"
+    },
+    "fear-greed.json": {
+      "updatedAt": null,
+      "status": "retained"
     },
     "kr-indices.json": {
       "updatedAt": "2026-12-19T01:19:35.566Z",
@@ -28,156 +476,48 @@
       "updatedAt": "2026-12-19T01:19:42.231Z",
       "status": "ok"
     },
-    "sectors.json": {
-      "updatedAt": "2026-12-19T01:19:42.259Z",
+    "markets.json": {
+      "updatedAt": "2026-12-19T01:19:34.349Z",
       "status": "ok"
     },
-    "stocks.json": {
-      "updatedAt": "2026-12-19T01:19:44.282Z",
+    "sectors-aibio-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:47.342Z",
+      "status": "ok"
+    },
+    "sectors-aibio-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:47.343Z",
+      "status": "ok"
+    },
+    "sectors-auto-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:47.558Z",
+      "status": "ok"
+    },
+    "sectors-auto-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:47.559Z",
+      "status": "ok"
+    },
+    "sectors-bio-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:47.371Z",
+      "status": "ok"
+    },
+    "sectors-bio-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:47.372Z",
+      "status": "ok"
+    },
+    "sectors-china-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:47.708Z",
+      "status": "ok"
+    },
+    "sectors-china-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:47.709Z",
       "status": "ok"
     },
     "sectors-cloud-QQQ.json": {
       "updatedAt": "2026-12-19T01:19:44.658Z",
       "status": "ok"
     },
-    "sectors-mega-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:44.658Z",
-      "status": "ok"
-    },
     "sectors-cloud-SOXX.json": {
       "updatedAt": "2026-12-19T01:19:44.780Z",
-      "status": "ok"
-    },
-    "sectors-mega-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:44.784Z",
-      "status": "ok"
-    },
-    "sectors-semi-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:44.991Z",
-      "status": "ok"
-    },
-    "sectors-semi-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:44.995Z",
-      "status": "ok"
-    },
-    "sectors-memory-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.009Z",
-      "status": "ok"
-    },
-    "sectors-memory-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.010Z",
-      "status": "ok"
-    },
-    "sectors-cpu-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.093Z",
-      "status": "ok"
-    },
-    "sectors-cpu-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.094Z",
-      "status": "ok"
-    },
-    "sectors-equipment-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.163Z",
-      "status": "ok"
-    },
-    "sectors-equipment-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.165Z",
-      "status": "ok"
-    },
-    "sectors-powersemi-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.262Z",
-      "status": "ok"
-    },
-    "sectors-powersemi-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.264Z",
-      "status": "ok"
-    },
-    "sectors-design-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.323Z",
-      "status": "ok"
-    },
-    "sectors-design-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.324Z",
-      "status": "ok"
-    },
-    "sectors-oem-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.384Z",
-      "status": "ok"
-    },
-    "sectors-oem-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.387Z",
-      "status": "ok"
-    },
-    "sectors-neocloud-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.471Z",
-      "status": "ok"
-    },
-    "sectors-neocloud-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.472Z",
-      "status": "ok"
-    },
-    "sectors-crypto-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.565Z",
-      "status": "ok"
-    },
-    "sectors-crypto-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.567Z",
-      "status": "ok"
-    },
-    "sectors-software-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.612Z",
-      "status": "ok"
-    },
-    "sectors-software-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.615Z",
-      "status": "ok"
-    },
-    "sectors-cyber-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.758Z",
-      "status": "ok"
-    },
-    "sectors-cyber-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.760Z",
-      "status": "ok"
-    },
-    "sectors-entertainment-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.778Z",
-      "status": "ok"
-    },
-    "sectors-entertainment-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.779Z",
-      "status": "ok"
-    },
-    "sectors-datacenter-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.925Z",
-      "status": "ok"
-    },
-    "sectors-datacenter-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.933Z",
-      "status": "ok"
-    },
-    "sectors-telecom-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:45.937Z",
-      "status": "ok"
-    },
-    "sectors-telecom-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:45.938Z",
-      "status": "ok"
-    },
-    "sectors-quantum-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:46.114Z",
-      "status": "ok"
-    },
-    "sectors-quantum-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:46.115Z",
-      "status": "ok"
-    },
-    "sectors-staples-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:46.167Z",
-      "status": "ok"
-    },
-    "sectors-staples-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:46.169Z",
       "status": "ok"
     },
     "sectors-consumer-QQQ.json": {
@@ -188,6 +528,38 @@
       "updatedAt": "2026-12-19T01:19:46.341Z",
       "status": "ok"
     },
+    "sectors-cpu-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.093Z",
+      "status": "ok"
+    },
+    "sectors-cpu-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.094Z",
+      "status": "ok"
+    },
+    "sectors-crypto-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.565Z",
+      "status": "ok"
+    },
+    "sectors-crypto-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.567Z",
+      "status": "ok"
+    },
+    "sectors-cyber-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.758Z",
+      "status": "ok"
+    },
+    "sectors-cyber-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.760Z",
+      "status": "ok"
+    },
+    "sectors-datacenter-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.925Z",
+      "status": "ok"
+    },
+    "sectors-datacenter-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.933Z",
+      "status": "ok"
+    },
     "sectors-defense-QQQ.json": {
       "updatedAt": "2026-12-19T01:19:46.438Z",
       "status": "ok"
@@ -196,36 +568,12 @@
       "updatedAt": "2026-12-19T01:19:46.441Z",
       "status": "ok"
     },
-    "sectors-space-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:46.476Z",
+    "sectors-design-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.323Z",
       "status": "ok"
     },
-    "sectors-space-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:46.478Z",
-      "status": "ok"
-    },
-    "sectors-industrial-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:46.611Z",
-      "status": "ok"
-    },
-    "sectors-industrial-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:46.612Z",
-      "status": "ok"
-    },
-    "sectors-transport-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:46.638Z",
-      "status": "ok"
-    },
-    "sectors-transport-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:46.640Z",
-      "status": "ok"
-    },
-    "sectors-robot-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:46.745Z",
-      "status": "ok"
-    },
-    "sectors-robot-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:46.747Z",
+    "sectors-design-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.324Z",
       "status": "ok"
     },
     "sectors-electric-QQQ.json": {
@@ -244,44 +592,20 @@
       "updatedAt": "2026-12-19T01:19:46.963Z",
       "status": "ok"
     },
-    "sectors-nuclear-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:46.972Z",
+    "sectors-entertainment-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.778Z",
       "status": "ok"
     },
-    "sectors-nuclear-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:46.975Z",
+    "sectors-entertainment-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.779Z",
       "status": "ok"
     },
-    "sectors-refinery-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:47.125Z",
+    "sectors-equipment-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.163Z",
       "status": "ok"
     },
-    "sectors-refinery-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:47.128Z",
-      "status": "ok"
-    },
-    "sectors-materials-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:47.135Z",
-      "status": "ok"
-    },
-    "sectors-materials-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:47.136Z",
-      "status": "ok"
-    },
-    "sectors-aibio-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:47.342Z",
-      "status": "ok"
-    },
-    "sectors-aibio-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:47.343Z",
-      "status": "ok"
-    },
-    "sectors-bio-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:47.371Z",
-      "status": "ok"
-    },
-    "sectors-bio-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:47.372Z",
+    "sectors-equipment-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.165Z",
       "status": "ok"
     },
     "sectors-finance-QQQ.json": {
@@ -292,20 +616,140 @@
       "updatedAt": "2026-12-19T01:19:47.512Z",
       "status": "ok"
     },
-    "sectors-auto-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:47.558Z",
+    "sectors-industrial-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:46.611Z",
       "status": "ok"
     },
-    "sectors-auto-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:47.559Z",
+    "sectors-industrial-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:46.612Z",
       "status": "ok"
     },
-    "sectors-china-QQQ.json": {
-      "updatedAt": "2026-12-19T01:19:47.708Z",
+    "sectors-materials-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:47.135Z",
       "status": "ok"
     },
-    "sectors-china-SOXX.json": {
-      "updatedAt": "2026-12-19T01:19:47.709Z",
+    "sectors-materials-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:47.136Z",
+      "status": "ok"
+    },
+    "sectors-mega-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:44.658Z",
+      "status": "ok"
+    },
+    "sectors-mega-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:44.784Z",
+      "status": "ok"
+    },
+    "sectors-memory-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.009Z",
+      "status": "ok"
+    },
+    "sectors-memory-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.010Z",
+      "status": "ok"
+    },
+    "sectors-neocloud-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.471Z",
+      "status": "ok"
+    },
+    "sectors-neocloud-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.472Z",
+      "status": "ok"
+    },
+    "sectors-nuclear-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:46.972Z",
+      "status": "ok"
+    },
+    "sectors-nuclear-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:46.975Z",
+      "status": "ok"
+    },
+    "sectors-oem-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.384Z",
+      "status": "ok"
+    },
+    "sectors-oem-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.387Z",
+      "status": "ok"
+    },
+    "sectors-powersemi-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.262Z",
+      "status": "ok"
+    },
+    "sectors-powersemi-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.264Z",
+      "status": "ok"
+    },
+    "sectors-quantum-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:46.114Z",
+      "status": "ok"
+    },
+    "sectors-quantum-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:46.115Z",
+      "status": "ok"
+    },
+    "sectors-refinery-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:47.125Z",
+      "status": "ok"
+    },
+    "sectors-refinery-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:47.128Z",
+      "status": "ok"
+    },
+    "sectors-robot-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:46.745Z",
+      "status": "ok"
+    },
+    "sectors-robot-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:46.747Z",
+      "status": "ok"
+    },
+    "sectors-semi-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:44.991Z",
+      "status": "ok"
+    },
+    "sectors-semi-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:44.995Z",
+      "status": "ok"
+    },
+    "sectors-software-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.612Z",
+      "status": "ok"
+    },
+    "sectors-software-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.615Z",
+      "status": "ok"
+    },
+    "sectors-space-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:46.476Z",
+      "status": "ok"
+    },
+    "sectors-space-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:46.478Z",
+      "status": "ok"
+    },
+    "sectors-staples-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:46.167Z",
+      "status": "ok"
+    },
+    "sectors-staples-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:46.169Z",
+      "status": "ok"
+    },
+    "sectors-telecom-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:45.937Z",
+      "status": "ok"
+    },
+    "sectors-telecom-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:45.938Z",
+      "status": "ok"
+    },
+    "sectors-transport-QQQ.json": {
+      "updatedAt": "2026-12-19T01:19:46.638Z",
+      "status": "ok"
+    },
+    "sectors-transport-SOXX.json": {
+      "updatedAt": "2026-12-19T01:19:46.640Z",
       "status": "ok"
     },
     "sectors-travel-QQQ.json": {
@@ -316,461 +760,17 @@
       "updatedAt": "2026-12-19T01:19:47.786Z",
       "status": "ok"
     },
-    "news-global.json": {
-      "updatedAt": "2026-12-19T01:19:51.799Z",
+    "sectors.json": {
+      "updatedAt": "2026-12-19T01:19:42.259Z",
       "status": "ok"
-    },
-    "news-us.json": {
-      "updatedAt": "2026-12-19T01:19:53.810Z",
-      "status": "ok"
-    },
-    "news-kr.json": {
-      "updatedAt": "2026-12-19T01:19:56.716Z",
-      "status": "ok"
-    },
-    "news-tw.json": {
-      "updatedAt": "2026-12-19T01:20:00.701Z",
-      "status": "ok"
-    },
-    "news-cn.json": {
-      "updatedAt": "2026-12-19T01:20:03.309Z",
-      "status": "ok"
-    },
-    "news-jp.json": {
-      "updatedAt": "2026-12-19T01:20:07.629Z",
-      "status": "ok"
-    },
-    "news-tech.json": {
-      "updatedAt": "2026-12-19T01:20:09.700Z",
-      "status": "ok"
-    },
-    "news-ai.json": {
-      "updatedAt": "2026-12-19T01:20:11.812Z",
-      "status": "ok"
-    },
-    "breadth-global.json": {
-      "updatedAt": "2026-12-19T01:21:26.599Z",
-      "status": "ok"
-    },
-    "breadth-kr.json": {
-      "updatedAt": "2026-12-19T01:21:44.046Z",
-      "status": "ok"
-    },
-    "charts/NASDAQ%3AIXIC.json": {
-      "updatedAt": "2026-12-19T01:21:44.533Z",
-      "status": "ok"
-    },
-    "charts/SP%3ASPX.json": {
-      "updatedAt": "2026-12-19T01:21:44.554Z",
-      "status": "ok"
-    },
-    "charts/NASDAQ%3ANDX.json": {
-      "updatedAt": "2026-12-19T01:21:44.574Z",
-      "status": "ok"
-    },
-    "charts/NASDAQ%3ASOX.json": {
-      "updatedAt": "2026-12-19T01:21:45.061Z",
-      "status": "ok"
-    },
-    "charts/CBOE%3AVIX.json": {
-      "updatedAt": "2026-12-19T01:21:45.070Z",
-      "status": "ok"
-    },
-    "charts/DJ%3ADJI.json": {
-      "updatedAt": "2026-12-19T01:21:45.284Z",
-      "status": "ok"
-    },
-    "charts/TWSE%3AIX0001.json": {
-      "updatedAt": "2026-12-19T01:21:45.574Z",
-      "status": "ok"
-    },
-    "charts/TVC%3ANI225.json": {
-      "updatedAt": "2026-12-19T01:21:45.626Z",
-      "status": "ok"
-    },
-    "charts/SSE%3A000001.json": {
-      "updatedAt": "2026-12-19T01:21:45.768Z",
-      "status": "ok"
-    },
-    "charts/SZSE%3A399001.json": {
-      "updatedAt": "2026-12-19T01:21:46.087Z",
-      "status": "ok"
-    },
-    "charts/KRX%3AKOSPI.json": {
-      "updatedAt": "2026-12-19T01:21:46.384Z",
-      "status": "ok"
-    },
-    "charts/KRX%3AKOSDAQ.json": {
-      "updatedAt": "2026-12-19T01:21:46.605Z",
-      "status": "ok"
-    },
-    "charts/KRX%3AKOSPI200.json": {
-      "updatedAt": "2026-12-19T01:21:46.957Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A005930.json": {
-      "updatedAt": "2026-12-19T01:21:47.221Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A000660.json": {
-      "updatedAt": "2026-12-19T01:21:47.520Z",
-      "status": "ok"
-    },
-    "charts/SSE%3A000300.json": {
-      "updatedAt": "2026-12-19T01:21:47.760Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A373220.json": {
-      "updatedAt": "2026-12-19T01:21:47.798Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A005380.json": {
-      "updatedAt": "2026-12-19T01:21:48.101Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A035420.json": {
-      "updatedAt": "2026-12-19T01:21:48.311Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A068270.json": {
-      "updatedAt": "2026-12-19T01:21:48.335Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A005935.json": {
-      "updatedAt": "2026-12-19T01:21:48.648Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A402340.json": {
-      "updatedAt": "2026-12-19T01:21:48.789Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A009150.json": {
-      "updatedAt": "2026-12-19T01:21:48.890Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A207940.json": {
-      "updatedAt": "2026-12-19T01:21:49.165Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A032830.json": {
-      "updatedAt": "2026-12-19T01:21:49.367Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A105560.json": {
-      "updatedAt": "2026-12-19T01:21:49.440Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A028260.json": {
-      "updatedAt": "2026-12-19T01:21:49.771Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A034730.json": {
-      "updatedAt": "2026-12-19T01:21:49.987Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A055550.json": {
-      "updatedAt": "2026-12-19T01:21:50.090Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A000270.json": {
-      "updatedAt": "2026-12-19T01:21:50.336Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A006400.json": {
-      "updatedAt": "2026-12-19T01:21:50.523Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A012330.json": {
-      "updatedAt": "2026-12-19T01:21:50.666Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A012450.json": {
-      "updatedAt": "2026-12-19T01:21:50.968Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A034020.json": {
-      "updatedAt": "2026-12-19T01:21:51.022Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A086790.json": {
-      "updatedAt": "2026-12-19T01:21:51.222Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A329180.json": {
-      "updatedAt": "2026-12-19T01:21:51.487Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A066570.json": {
-      "updatedAt": "2026-12-19T01:21:51.555Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A000810.json": {
-      "updatedAt": "2026-12-19T01:21:51.797Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A010120.json": {
-      "updatedAt": "2026-12-19T01:21:52.038Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A018260.json": {
-      "updatedAt": "2026-12-19T01:21:52.108Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A011200.json": {
-      "updatedAt": "2026-12-19T01:21:52.351Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A005490.json": {
-      "updatedAt": "2026-12-19T01:21:52.569Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A316140.json": {
-      "updatedAt": "2026-12-19T01:21:52.705Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A138040.json": {
-      "updatedAt": "2026-12-19T01:21:53.011Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A298040.json": {
-      "updatedAt": "2026-12-19T01:21:53.092Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A010130.json": {
-      "updatedAt": "2026-12-19T01:21:53.315Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A267260.json": {
-      "updatedAt": "2026-12-19T01:21:53.545Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A051910.json": {
-      "updatedAt": "2026-12-19T01:21:53.647Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A015760.json": {
-      "updatedAt": "2026-12-19T01:21:53.854Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A042700.json": {
-      "updatedAt": "2026-12-19T01:21:54.076Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A009540.json": {
-      "updatedAt": "2026-12-19T01:21:54.202Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A033780.json": {
-      "updatedAt": "2026-12-19T01:21:54.404Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A003670.json": {
-      "updatedAt": "2026-12-19T01:21:54.650Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A086280.json": {
-      "updatedAt": "2026-12-19T01:21:54.746Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A042660.json": {
-      "updatedAt": "2026-12-19T01:21:54.980Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A096770.json": {
-      "updatedAt": "2026-12-19T01:21:55.263Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A017670.json": {
-      "updatedAt": "2026-12-19T01:21:55.292Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A003550.json": {
-      "updatedAt": "2026-12-19T01:21:55.509Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A024110.json": {
-      "updatedAt": "2026-12-19T01:21:55.820Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A010140.json": {
-      "updatedAt": "2026-12-19T01:21:55.823Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A006800.json": {
-      "updatedAt": "2026-12-19T01:21:56.118Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A035720.json": {
-      "updatedAt": "2026-12-19T01:21:56.344Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A028050.json": {
-      "updatedAt": "2026-12-19T01:21:56.459Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A272210.json": {
-      "updatedAt": "2026-12-19T01:21:56.635Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A267250.json": {
-      "updatedAt": "2026-12-19T01:21:56.979Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A030200.json": {
-      "updatedAt": "2026-12-19T01:21:57.209Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A196170.json": {
-      "updatedAt": "2026-12-19T01:21:57.215Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A180640.json": {
-      "updatedAt": "2026-12-19T01:21:57.521Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A307950.json": {
-      "updatedAt": "2026-12-19T01:21:57.717Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A278470.json": {
-      "updatedAt": "2026-12-19T01:21:57.728Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A003490.json": {
-      "updatedAt": "2026-12-19T01:21:58.073Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A277810.json": {
-      "updatedAt": "2026-12-19T01:21:58.176Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A005830.json": {
-      "updatedAt": "2026-12-19T01:21:58.259Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A247540.json": {
-      "updatedAt": "2026-12-19T01:21:58.569Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A010950.json": {
-      "updatedAt": "2026-12-19T01:21:58.812Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A323410.json": {
-      "updatedAt": "2026-12-19T01:21:58.821Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A047810.json": {
-      "updatedAt": "2026-12-19T01:21:59.348Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A064400.json": {
-      "updatedAt": "2026-12-19T01:21:59.377Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A086520.json": {
-      "updatedAt": "2026-12-19T01:21:59.527Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A443060.json": {
-      "updatedAt": "2026-12-19T01:21:59.868Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A259960.json": {
-      "updatedAt": "2026-12-19T01:21:59.945Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A000150.json": {
-      "updatedAt": "2026-12-19T01:22:00.069Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A003230.json": {
-      "updatedAt": "2026-12-19T01:22:00.490Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A0126Z0.json": {
-      "updatedAt": "2026-12-19T01:22:00.525Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A047050.json": {
-      "updatedAt": "2026-12-19T01:22:00.690Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A079550.json": {
-      "updatedAt": "2026-12-19T01:22:01.047Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A005940.json": {
-      "updatedAt": "2026-12-19T01:22:01.138Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A000720.json": {
-      "updatedAt": "2026-12-19T01:22:01.248Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A090430.json": {
-      "updatedAt": "2026-12-19T01:22:01.579Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A161390.json": {
-      "updatedAt": "2026-12-19T01:22:01.656Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A011070.json": {
-      "updatedAt": "2026-12-19T01:22:01.803Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A071050.json": {
-      "updatedAt": "2026-12-19T01:22:02.200Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A064350.json": {
-      "updatedAt": "2026-12-19T01:22:02.229Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A352820.json": {
-      "updatedAt": "2026-12-19T01:22:02.322Z",
-      "status": "ok"
-    },
-    "briefings.json": {
-      "updatedAt": null,
-      "status": "retained"
-    },
-    "charts/KRX%3A000500.json": {
-      "updatedAt": "2026-12-12T11:51:41.583Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A016360.json": {
-      "updatedAt": "2026-12-02T17:27:11.956Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A021240.json": {
-      "updatedAt": "2026-11-30T00:55:59.909Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A032640.json": {
-      "updatedAt": "2026-11-26T19:37:49.276Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A036930.json": {
-      "updatedAt": "2026-12-06T15:40:16.697Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A078930.json": {
-      "updatedAt": "2026-12-15T16:02:14.523Z",
-      "status": "ok"
-    },
-    "charts/KRX%3A326030.json": {
-      "updatedAt": "2026-12-01T10:50:37.644Z",
-      "status": "ok"
-    },
-    "fear-greed.json": {
-      "updatedAt": null,
-      "status": "retained"
     },
     "sentiment-details.json": {
       "updatedAt": null,
       "status": "retained"
+    },
+    "stocks.json": {
+      "updatedAt": "2026-12-19T01:19:44.282Z",
+      "status": "ok"
     },
     "telegram.enc.json": {
       "updatedAt": null,
