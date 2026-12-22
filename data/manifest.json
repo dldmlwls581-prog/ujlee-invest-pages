@@ -1,51 +1,59 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T02:50:06.923Z",
+  "generatedAt": "2026-12-22T03:02:17.968Z",
   "mode": "scheduled-snapshots",
   "bootstrap": false,
   "files": {
     "gpu-rental.json": {
-      "updatedAt": "2026-12-22T02:50:07.231Z",
+      "updatedAt": "2026-12-22T03:02:18.362Z",
       "status": "ok"
     },
     "rates.json": {
-      "updatedAt": "2026-12-22T02:50:07.627Z",
+      "updatedAt": "2026-12-22T03:02:18.742Z",
       "status": "ok"
     },
     "macro.json": {
-      "updatedAt": "2026-12-22T02:50:08.279Z",
+      "updatedAt": "2026-12-22T03:02:19.310Z",
       "status": "ok"
     },
     "news-global.json": {
-      "updatedAt": "2026-12-22T02:50:13.785Z",
+      "updatedAt": "2026-12-22T03:02:21.198Z",
       "status": "ok"
     },
     "news-us.json": {
-      "updatedAt": "2026-12-22T02:50:17.613Z",
+      "updatedAt": "2026-12-22T03:02:23.431Z",
       "status": "ok"
     },
     "news-kr.json": {
-      "updatedAt": "2026-12-22T02:50:20.682Z",
+      "updatedAt": "2026-12-22T03:02:34.132Z",
       "status": "ok"
     },
     "news-tw.json": {
-      "updatedAt": "2026-12-22T02:50:23.258Z",
+      "updatedAt": "2026-12-22T03:02:35.838Z",
       "status": "ok"
     },
     "news-cn.json": {
-      "updatedAt": "2026-12-22T02:50:26.105Z",
+      "updatedAt": "2026-12-22T03:02:37.809Z",
       "status": "ok"
     },
     "news-jp.json": {
-      "updatedAt": "2026-12-22T02:50:29.254Z",
+      "updatedAt": "2026-12-22T03:02:40.030Z",
       "status": "ok"
     },
     "news-tech.json": {
-      "updatedAt": "2026-12-22T02:50:30.668Z",
+      "updatedAt": "2026-12-22T03:02:41.222Z",
       "status": "ok"
     },
     "news-ai.json": {
-      "updatedAt": "2026-12-22T02:50:32.736Z",
+      "updatedAt": "2026-12-22T03:02:42.755Z",
+      "status": "ok"
+    },
+    "markets.json": {
+      "updatedAt": "2026-12-22T03:02:42.805Z",
+      "status": "ok"
+    },
+    "kr-indices.json": {
+      "updatedAt": "2026-12-22T03:02:44.170Z",
       "status": "ok"
     },
     "breadth-global.json": {
@@ -468,16 +476,8 @@
       "updatedAt": null,
       "status": "retained"
     },
-    "kr-indices.json": {
-      "updatedAt": "2026-12-21T20:37:32.173Z",
-      "status": "ok"
-    },
     "kr-map.json": {
       "updatedAt": "2026-12-21T19:48:23.286Z",
-      "status": "ok"
-    },
-    "markets.json": {
-      "updatedAt": "2026-12-21T20:37:30.777Z",
       "status": "ok"
     },
     "sectors-aibio-QQQ.json": {
