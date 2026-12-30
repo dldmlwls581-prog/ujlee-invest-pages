@@ -1,59 +1,51 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T18:53:11.408Z",
+  "generatedAt": "2026-12-30T23:55:28.989Z",
   "mode": "scheduled-snapshots",
   "bootstrap": false,
   "files": {
     "gpu-rental.json": {
-      "updatedAt": "2026-12-30T18:53:11.656Z",
+      "updatedAt": "2026-12-30T23:55:29.237Z",
       "status": "ok"
     },
     "rates.json": {
-      "updatedAt": "2026-12-30T18:53:12.068Z",
+      "updatedAt": "2026-12-30T23:55:29.746Z",
       "status": "ok"
     },
     "macro.json": {
-      "updatedAt": "2026-12-30T18:53:12.409Z",
+      "updatedAt": "2026-12-30T23:55:30.160Z",
       "status": "ok"
     },
     "news-global.json": {
-      "updatedAt": "2026-12-30T17:39:41.278Z",
-      "status": "stale"
-    },
-    "news-us.json": {
-      "updatedAt": "2026-12-30T17:39:43.585Z",
-      "status": "stale"
-    },
-    "news-kr.json": {
-      "updatedAt": "2026-12-30T17:39:45.612Z",
-      "status": "stale"
-    },
-    "news-tw.json": {
-      "updatedAt": "2026-12-30T17:39:49.105Z",
-      "status": "stale"
-    },
-    "news-cn.json": {
-      "updatedAt": "2026-12-30T17:39:51.075Z",
-      "status": "stale"
-    },
-    "news-jp.json": {
-      "updatedAt": "2026-12-30T17:39:53.936Z",
-      "status": "stale"
-    },
-    "news-tech.json": {
-      "updatedAt": "2026-12-30T17:39:57.260Z",
-      "status": "stale"
-    },
-    "news-ai.json": {
-      "updatedAt": "2026-12-30T17:39:58.425Z",
-      "status": "stale"
-    },
-    "markets.json": {
-      "updatedAt": "2026-12-30T18:54:32.078Z",
+      "updatedAt": "2026-12-30T23:55:33.647Z",
       "status": "ok"
     },
-    "kr-indices.json": {
-      "updatedAt": "2026-12-30T18:54:33.636Z",
+    "news-us.json": {
+      "updatedAt": "2026-12-30T23:55:35.930Z",
+      "status": "ok"
+    },
+    "news-kr.json": {
+      "updatedAt": "2026-12-30T23:55:39.341Z",
+      "status": "ok"
+    },
+    "news-tw.json": {
+      "updatedAt": "2026-12-30T23:55:41.737Z",
+      "status": "ok"
+    },
+    "news-cn.json": {
+      "updatedAt": "2026-12-30T23:55:44.110Z",
+      "status": "ok"
+    },
+    "news-jp.json": {
+      "updatedAt": "2026-12-30T23:55:46.785Z",
+      "status": "ok"
+    },
+    "news-tech.json": {
+      "updatedAt": "2026-12-30T23:55:49.237Z",
+      "status": "ok"
+    },
+    "news-ai.json": {
+      "updatedAt": "2026-12-30T23:55:50.356Z",
       "status": "ok"
     },
     "breadth-global.json": {
@@ -476,8 +468,16 @@
       "updatedAt": null,
       "status": "retained"
     },
+    "kr-indices.json": {
+      "updatedAt": "2026-12-30T18:54:33.636Z",
+      "status": "ok"
+    },
     "kr-map.json": {
       "updatedAt": "2026-12-30T17:39:32.454Z",
+      "status": "ok"
+    },
+    "markets.json": {
+      "updatedAt": "2026-12-30T18:54:32.078Z",
       "status": "ok"
     },
     "sectors-aibio-QQQ.json": {
@@ -777,40 +777,7 @@
       "status": "retained"
     }
   },
-  "errors": [
-    {
-      "file": "news-global.json",
-      "message": "수집 실패 · 마지막 정상 데이터 유지"
-    },
-    {
-      "file": "news-us.json",
-      "message": "수집 실패 · 마지막 정상 데이터 유지"
-    },
-    {
-      "file": "news-kr.json",
-      "message": "수집 실패 · 마지막 정상 데이터 유지"
-    },
-    {
-      "file": "news-tw.json",
-      "message": "수집 실패 · 마지막 정상 데이터 유지"
-    },
-    {
-      "file": "news-cn.json",
-      "message": "수집 실패 · 마지막 정상 데이터 유지"
-    },
-    {
-      "file": "news-jp.json",
-      "message": "수집 실패 · 마지막 정상 데이터 유지"
-    },
-    {
-      "file": "news-tech.json",
-      "message": "수집 실패 · 마지막 정상 데이터 유지"
-    },
-    {
-      "file": "news-ai.json",
-      "message": "수집 실패 · 마지막 정상 데이터 유지"
-    }
-  ],
+  "errors": [],
   "chartSymbols": [
     "SP:SPX",
     "NASDAQ:IXIC",
